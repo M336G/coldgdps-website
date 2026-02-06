@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle at top left, #0a1a3b, #0a1229);
+    text-align: center;
+    min-height: 100vh;
+}
+
+#top-div {
+    background: linear-gradient(135deg, #1a62c0 0%, #4a8df1 100%);
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+#top-div img {
+    border-radius: 100px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s ease;
+}
+
+#top-div img:hover {
+    transform: scale(1.05);
+}
+
+h1 {
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+h4 {
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.link-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    margin: 10px;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.link-btn:hover {
+    background: white;
+    color: #1a62c0;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+}
+
+.link-btn i,
+.link-btn img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+#links-div {
+    padding: 50px 20px;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+footer a {
+    color: #4a8df1;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .link-btn {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+}
+
+a:hover img {
+    filter: invert(27%) sepia(84%) saturate(1409%) hue-rotate(196deg) brightness(96%) contrast(94%);
+}
